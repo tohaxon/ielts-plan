@@ -8,11 +8,6 @@ A free, offline-capable study app for Bangla-speaking IELTS Academic learners. *
 ## Files (all must sit together at the top level)
 `index.html` (the whole app) · `sw.js` (offline) · `manifest.webmanifest` · `logo.png` · `icon-192.png` · `icon-512.png` · `icon-maskable-512.png`
 
-## Publish on GitHub Pages
-1. Create a public repository and upload these files (not the zip).
-2. Settings > Pages > Deploy from a branch > `main` / `(root)` > Save.
-3. Open `https://YOUR-USERNAME.github.io/REPO-NAME/` after 1-3 minutes.
-
 ## Updating
 Replace the files, then change the version number in `sw.js` (`const C="ielts60-v47"`, for example to `v48`) so phones fetch the new version.
 
